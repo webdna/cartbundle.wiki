@@ -1,5 +1,3 @@
-## Installation
-
 To install Cart Bundle, follow these steps:
 
 1. Download & unzip the file and place the `cartbundle` directory into your `craft/plugins` directory
