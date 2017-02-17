@@ -6,4 +6,4 @@
  - [Add to cart](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#add-to-cart)
  - [Add to cart with MultiAdd](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#add-to-cart-with-multiadd)
  - [Cart Display](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#cart-display)
- - [Updating Quantity](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#updated-quantity)
+ - [Updating Quantities](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#updated-quantities)
