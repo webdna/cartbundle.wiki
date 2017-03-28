@@ -9,3 +9,4 @@
  - [Add to cart with MultiAdd](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#add-to-cart-with-multiadd)
  - [Cart Display](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#cart-display)
  - [Updating Quantities](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#updating-quantities)
+ - [Removing Bundles from the Cart](https://github.com/webdna/cartbundle/wiki/03.-Example-Templates#removing-bundles-from-the-cart)
